@@ -1,0 +1,40 @@
+# ===============================
+# DATOS
+# ===============================
+
+x  <- c(0, 1, 2, 3, 4)
+lx <- c(1.00, 0.17, 0.13, 0.02, 0.00)
+qx <- c(0.83, 0.21, 0.84, 0.88, 1.00)
+
+# Cerrar gráficos anteriores si están bloqueados
+graphics.off()
+
+# ===============================
+#  PROPORCIÓN DE SOBREVIVIENTES (lx)
+# ===============================
+
+plot(x, lx,
+     type = "b",            # línea + puntos
+     pch = 16,              # tipo de punto sólido
+     lwd = 2,               # grosor de línea
+     ylim = c(0,1),         # escala fija 0–1
+     xlab = "Intervalo de edad (años)",
+     ylab = "Proporción de sobrevivientes (lx)",
+     main = "Curva de sobrevivencia (lx)")
+
+grid()
+
+# ===============================
+# TASA DE MORTALIDAD ESPECÍFICA (qx)
+# ===============================
+
+plot(x, qx,
+     type = "b",
+     pch = 16,
+     lwd = 2,
+     ylim = c(0,1),
+     xlab = "Intervalo de edad (años)",
+     ylab = "Tasa de mortalidad (qx)",
+     main = "Tasa de mortalidad específica por edad")
+
+grid()
